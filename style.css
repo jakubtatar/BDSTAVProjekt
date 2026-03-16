@@ -1,0 +1,117 @@
+:root{
+    --primary-color: black;
+    --secondary-color: white;
+    --font-stack: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*body{
+    background-image: url(Resources/BackgroundCrane.png);
+    background-size: cover;
+    background-repeat: repeat;
+}*/
+
+header{
+    background-color: var(--primary-color);
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    z-index: 10;
+}
+
+.Header-Logo{
+    max-width: 500px;
+    height: 250px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: 0.3s ease;
+}
+
+.Header-Logo:hover{
+    transform: scale(1.05);
+}
+
+.Header-Buttons{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.Header-Button{
+    font-family: var(--font-stack);
+    background-color: transparent;
+    color: var(--secondary-color);
+    font-size: 30px;
+    border: 0px;
+    margin: 10px 10px;
+    transition: 0.3s ease;
+}
+
+.Header-Button:hover{
+    transform: scale(1.2);
+    font-weight: bold;
+}
+
+/*Section1*/
+.Section1{
+    margin-top: 300px;
+    height: 600px;
+    display: flex;
+    background-color: aqua;
+    background-image: url(Resources/BackgroundCrane.png);
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+
+.Section1-Text{
+    color: var(--secondary-color);
+    font-family: var(--font-stack);
+    font-size: 150px;
+    max-lines: 2;
+    text-align: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.Section1-Text:hover{
+    transform: scale(1.05);
+    transform: rotate(-5deg);
+}
+
+/*Section2*/
+.Section2{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-family: var(--font-stack);
+    height: 350px;
+    display: flex;
+    flex: 1fr;
+}
+
+.Section2-Text{
+    color: var(--secondary-color);
+    font-family: var(--font-stack);
+    font-size: 30px;
+    max-lines: 2;
+    text-align: center;
+    align-items: center;
+}
+
+/*Footer*/
+footer{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-family: var(--font-stack);
+    font-size: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.Footer-Shortcuts{
+    max-width: 500px;
+}
+
+.Footer-Shortcut{
+    display: block;
+}
