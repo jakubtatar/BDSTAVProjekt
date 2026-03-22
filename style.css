@@ -102,6 +102,7 @@ header {
 .Section2 {
     background-color: var(--primary-color);
     color: var(--secondary-color);
+<<<<<<< HEAD
     padding: 80px 20px;
     display: flex;
     flex-direction: column;
@@ -109,6 +110,31 @@ header {
     gap: 30px;
 }
 
+=======
+    padding: 80px 5%;
+    display: flex;
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.Section2-Content {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 30px;
+}
+
+.Section2-Image {
+    flex: 1; 
+    max-width: 600px; 
+    height: auto;
+    object-fit: contain;
+}
+
+>>>>>>> eab214c (22-3)
 .Section2-Text {
     font-size: 1.5rem;
     max-width: 900px;
@@ -217,6 +243,92 @@ header {
     justify-items: center;
 }
 
+<<<<<<< HEAD
+=======
+/*Section 6*/
+.Section6 {
+    background-color: var(--primary-color);
+    padding: 80px 20px;
+    border-top: 1px solid var(--accent-color);
+}
+
+.Contact-Simple {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.Contact-Text {
+    flex: 1;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.Contact-Text h2 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.Contact-List {
+    margin-top: 30px;
+}
+
+.Contact-List p {
+    margin-bottom: 10px;
+    font-size: 25px;
+    color: #ccc;
+}
+
+.Contact-List strong {
+    color: var(--secondary-color);
+    margin-right: 10px;
+}
+
+.Simple-Form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Simple-Form input, 
+.Simple-Form textarea {
+    background: #111;
+    border: 1px solid var(--accent-color);
+    padding: 12px;
+    color: var(--secondary-color);
+    font-family: inherit;
+    border-radius: 0;
+    font-size: 1.5rem;
+}
+
+.Simple-Form input:focus, 
+.Simple-Form textarea:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+}
+
+.Simple-Form button {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Simple-Form button:hover {
+    background: var(--accent-color);
+    color: var(--secondary-color);
+}
+
+>>>>>>> eab214c (22-3)
 .Info-Box {
     background: rgba(255,255,255,0.05);
     padding: 20px;
@@ -240,7 +352,11 @@ header {
 
 .Info-Box-Text {
     color: var(--secondary-color);
+<<<<<<< HEAD
     font-size: 1.8rem;
+=======
+    font-size: 25px;
+>>>>>>> eab214c (22-3)
 }
 
 /* Footer */
