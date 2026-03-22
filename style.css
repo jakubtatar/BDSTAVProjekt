@@ -28,6 +28,7 @@ header {
     z-index: 1000;
     padding: 1rem 0;
     box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        border: 1px solid var(--accent-color);
 }
 
 .Header-Logo {
@@ -152,7 +153,8 @@ header {
 /*Section 3*/
 .Section3 {
     min-height: 700px;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     justify-content: center;
     align-items: center;
     background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('Resources/BackgroundCrane.png');
@@ -160,6 +162,7 @@ header {
     background-position: center;
     background-attachment: fixed;
     padding: 40px 20px;
+    gap: 20px;
 }
 
 .Gallery-Box {
@@ -231,6 +234,66 @@ header {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
     justify-items: center;
+}
+
+/*Section 5*/
+.Section5 {
+    background-color: var(--primary-color);
+    padding: 100px 20px;
+    border-top: 2px solid var(--accent-color);
+}
+
+.Ponuka-Title {
+    color: var(--secondary-color);
+    font-size: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+
+.Ponuka-Grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+}
+
+.Ponuka-Karta {
+    background: #111;
+    border: 1px solid var(--accent-color);
+    padding: 40px 30px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.Ponuka-Karta:hover {
+    border-color: var(--secondary-color);
+    transform: translateY(-20px);
+}
+
+.Ponuka-Karta h3 {
+    color: var(--secondary-color);
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.Ponuka-Karta p {
+    color: var(--secondary-color);
+    font-size: 25px;
+    line-height: 26px;
+    margin-bottom: 25px;
+}
+
+.Cena {
+    display: block;
+    color: var(--secondary-color);
+    font-size: 22px;
+    font-weight: bold;
+    border-top: 1px solid #333;
+    padding-top: 15px;
 }
 
 /*Section 6*/
