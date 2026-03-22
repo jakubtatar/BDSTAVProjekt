@@ -102,15 +102,6 @@ header {
 .Section2 {
     background-color: var(--primary-color);
     color: var(--secondary-color);
-<<<<<<< HEAD
-    padding: 80px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
-}
-
-=======
     padding: 80px 5%;
     display: flex;
     flex-direction: row; 
@@ -134,7 +125,6 @@ header {
     object-fit: contain;
 }
 
->>>>>>> eab214c (22-3)
 .Section2-Text {
     font-size: 1.5rem;
     max-width: 900px;
@@ -243,8 +233,6 @@ header {
     justify-items: center;
 }
 
-<<<<<<< HEAD
-=======
 /*Section 6*/
 .Section6 {
     background-color: var(--primary-color);
@@ -328,7 +316,6 @@ header {
     color: var(--secondary-color);
 }
 
->>>>>>> eab214c (22-3)
 .Info-Box {
     background: rgba(255,255,255,0.05);
     padding: 20px;
@@ -352,11 +339,7 @@ header {
 
 .Info-Box-Text {
     color: var(--secondary-color);
-<<<<<<< HEAD
-    font-size: 1.8rem;
-=======
     font-size: 25px;
->>>>>>> eab214c (22-3)
 }
 
 /* Footer */
