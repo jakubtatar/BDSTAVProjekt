@@ -61,6 +61,7 @@
         </div>
     </div>
 
+    <h2 class="Section3-Title">Galéria našich projektov</h2>
     <div class="Section3" id="gallery">
         <div class="Gallery-Box" id="Gallery-Box">
             <img class="Gallery-Box-Image" id="Gallery-Box-Image" src="Resources/Gallery/1.png">
@@ -87,23 +88,36 @@
             <div class="Ponuka-Grid">
                 <div class="Ponuka-Karta">
                     <h3>Projektovanie</h3>
-                    <p>Kompletná dokumentácia a návrh objektu.</p>
-                    <span class="Cena">Cena od: 1200€</span>
+                    <p>Kompletná dokumentácia a návrh objektu.</p>    
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span class="Cena">Cena od: 1200€</span>
+                        <button class="Section2-Button">Mám záujem</button>
+                    </div>
+                    
                 </div>
                 <div class="Ponuka-Karta">
                     <h3>Administratívna činnosť</h3>
                     <p>Vybavenie všetkých úradov a povolení za vás.</p>
-                    <span class="Cena">Cena od: 400€</span>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span class="Cena">Cena od: 400€</span>
+                        <button class="Section2-Button">Mám záujem</button>
+                    </div>
                 </div>
                 <div class="Ponuka-Karta">
                     <h3>Realizácia stavieb</h3>
                     <p>Stavba rodinných domov a objektov.</p>
-                    <span class="Cena">Cena od: 80 000€</span>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span class="Cena">Cena od: 80 000€</span>
+                        <button class="Section2-Button">Mám záujem</button>
+                    </div>
                 </div>
                 <div class="Ponuka-Karta">
-                    <h3>3D Vizualizácie</h3>
-                    <p>Realistické náhľady vášho budúceho bývania.</p>
-                    <span class="Cena">Cena od: 250€</span>
+                    <h3>3D Vizualizácia</h3>
+                    <p>Kompletná 3D vizualizácia vašeho priestoru.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span class="Cena">Cena od: 350€</span>
+                        <button class="Section2-Button">Mám záujem</button>
+                    </div>
                 </div>
             </div>
     </div>
@@ -132,19 +146,19 @@
 
     <footer>
         <div class="Footer-Box">
-            <li class="Footer-Shortcuts">
+            <ul class="Footer-Shortcuts">
                 <a class="Footer-Shortcut" onclick="scrollToSection('home')">Domov</a>
                 <a class="Footer-Shortcut" onclick="scrollToSection('aboutus')">O nás</a>
                 <a class="Footer-Shortcut" onclick="scrollToSection('gallery')">Galéria</a>
                 <a class="Footer-Shortcut" onclick="scrollToSection('services')">Naše služby</a>
                 <a class="Footer-Shortcut" onclick="scrollToSection('contact')">Kontakt</a>
-            </li>
+            </ul>
 
-            <li class="Footer-Contacts">
+            <ul class="Footer-Contacts">
                 <ul class="Footer-Contact">Telefón: +421 904 514 871</ul>
                 <ul class="Footer-Contact">Email: bdstav.sro@gmail.com</ul>
                 <ul class="Footer-Contact">Pobočka: Veľká Okružná 17, Žilina 01 001</ul>
-            </li>
+            </ul>
         </div>
 
         <p class="Footer-Text">BDStav s.r.o. 2026, všetky práva vyhradené.</p>
